@@ -21,7 +21,6 @@ const saloni = {
   name: "Saloni Verma",
   role: "Full Stack Web Developer",
   company: "Arema Technologies",
-  education: "Diploma in Computer Science",
   focus: ["Responsive UI", "REST APIs", "Databases"],
   motto: "Learn. Build. Improve."
 };
