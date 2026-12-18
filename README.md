@@ -72,9 +72,9 @@ const saloni = {
 
 <div align="center">
 
-<a href="https://github.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/GitHub-C084FC?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+<a href="https://github.com/vermasaloni31"><img src="https://img.shields.io/badge/GitHub-C084FC?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 <a href="https://linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-818CF8?style=for-the-badge" alt="LinkedIn" /></a>
-<a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-FF9A9E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="mailto:saloni.verma@prewebdynamics.in"><img src="https://img.shields.io/badge/Email-FF9A9E?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff9a9e,50:c084fc,100:818cf8&height=120&section=footer" width="100%" alt="" />
 
